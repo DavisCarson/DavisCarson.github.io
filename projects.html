@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Davis Carson</title>
+<meta name="description" content="Vaela, CyPHER, Branchworks and a Transformer in NumPy. Try the color and source demos.">
+<link rel="icon" type="image/svg+xml" href="swimmer.svg">
+<link rel="stylesheet" href="wiki.css">
+</head>
+<body id="top">
+<a href="#main" class="skip">Skip to content</a>
+<header>
+<div class="name"><a href="index.html"><svg class="swim" viewBox="0 0 84 34" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="3.1" d="M25 22 41 14 33 6 19 11"/>
+<circle cx="51" cy="15" r="4.7" fill="currentColor" stroke="none"/>
+<path d="M6 22q5-3.6 10 0t10 0 10 0 10 0 10 0 10 0 10 0M15 28q5-3.6 10 0t10 0 10 0 10 0 10 0" stroke-width="1.9"/>
+<path d="m9 11 3 1m1-7 3 3m-9 9h3" stroke-width="1.45"/>
+</g></svg>Davis Carson</a></div>
+<nav aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="news.html">News</a><a href="projects.html" aria-current="page">Projects</a><a href="research.html">Research</a><a href="Davis_Carson_CV.pdf">CV</a></nav>
+</header>
+<main id="main"><h1>Projects</h1><div class="pair">
+<article id="vaela"><button class="art palette" data-dialog="colors" aria-label="Try the Vaela color example"><span class="chips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></button>
+<h2><a href="projects.html#vaela-details">Vaela</a></h2>
+<p>I built a styling app that helps people find clothes and cosmetics in shades they already like. So far, 5,000 people have used it.</p>
+<button class="action" data-dialog="colors">Compare two colors</button></article>
+<article id="cypher"><button class="art papers" data-dialog="sources" aria-label="Try the CyPHER evidence example">
+<svg viewBox="0 0 450 190" aria-hidden="true" fill="none"><defs><pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#92afde"/></pattern><g id="paper"><rect width="132" height="128" x="0" y="0" rx="3" fill="#fff" stroke="#92a9ce"/><path d="M16 20h57" stroke="#2d5089" stroke-width="6"/><path d="M16 35h96M16 42h81M16 49h94M16 88h101M16 95h88M16 102h95M16 109h64" stroke="#aabbd8" stroke-width="2.5"/><path d="M16 61h99M16 71h74" stroke="#ffcd73" stroke-width="7"/><path d="M16 61h99M16 71h74" stroke="#8e541e" stroke-width="1.8"/></g></defs>
+<rect width="450" height="190" fill="url(#dots)"/><g transform="translate(68 34) rotate(-5 66 64)"><use href="#paper"/></g><g transform="translate(251 29) rotate(5 66 64)"><use href="#paper"/></g><path d="M167 92 C219 92 224 86 266 86" stroke="#144db2" stroke-width="2" stroke-dasharray="4 4"/><circle cx="167" cy="92" r="5" fill="#144db2"/><circle cx="266" cy="86" r="5" fill="#144db2"/></svg></button>
+<h2><a href="projects.html#cypher-details">CyPHER</a></h2>
+<p>Five articles can all quote the same source. I led 114 interviews to learn how analysts check claims, then built a search tool with my team to trace reprints.</p>
+<button class="action" data-dialog="sources">Trace a reprint</button></article></div>
+<section class="prose" id="vaela-details"><h2>Vaela</h2>
+<p>I recruited and managed a team of five to build <a href="https://vaela.ai/">Vaela</a>. One of our first problems was matching a color across brands. What one company calls rose might look closer to another company’s coral.</p>
+<p>I used FAISS to find candidate products, then ranked their shades using CIEDE2000, a measure of how different two colors look. <button class="action" data-dialog="colors">Try the formula</button> on a pair of swatches.</p>
+<p>For wardrobe planning, I connected a language model to the user’s closet, calendar and weather data. If it suggests a piece the user doesn’t own, the system can flag the mistake and ask for a revision.</p>
+<p>I presented Vaela at UF’s Herbert Wertheim College of Engineering on behalf of the AI Systems program. <a href="research.html#color">Read my color matching note</a>.</p></section>
+<section class="prose" id="cypher-details"><h2>CyPHER</h2>
+<p>I lead a five-person team that started in UF’s Hacking for Defense program. I conducted 114 interviews to understand how analysts compare official statements over time.</p>
+<p>We built a search tool in Python and FastAPI around a collection of 5,154 Chinese-language documents. Each result links to the passage it came from. Analysts can follow a reprint to its source and export the passages they want to keep.</p>
+<p>In December 2026 I <a href="news.html#hawaii">demonstrated the prototype in Hawaii</a>. The <button class="action" data-dialog="sources">reprint example</button> here uses a fictional city bulletin.</p></section>
+<section class="prose"><h2>Other projects</h2>
+<h3>Branchworks</h3><p>Two teammates and I built a virtual notebook for researchers. We wrote our own version tracking so a researcher could review an earlier draft of a note and see what changed.</p>
+<h3>Transformer from scratch</h3><p>I implemented multi-head attention and masking in NumPy. One way to test the mask is to <a href="research.html#attention">change the last token</a> and see what happens to the earlier ones.</p></section></main>
+<footer><a href="mailto:daviscarson@ufl.edu">daviscarson@ufl.edu</a><a href="#top">Back to top ↑</a></footer>
+<dialog id="colors" aria-labelledby="colorTitle"><form method="dialog"><button aria-label="Close">×</button></form><div class="tag">Vaela · Interactive example</div><h3 id="colorTitle">How close are these shades?</h3><p>Change either swatch to calculate its perceptual distance from the other. Smaller values indicate more similar colors.</p><div class="choices"><label>Reference<input id="a" type="color" value="#ab5749"></label><label>Comparison<input id="b" type="color" value="#c16756"></label></div><output for="a b" id="score"></output><p>Computed here from sRGB under D65 using CIEDE2000 with unit weights. This example uses the formula directly.</p><button class="action" id="match">Match shades</button> <button class="action" id="reset">Reset</button></dialog>
+<dialog id="sources" aria-labelledby="srcTitle"><form method="dialog"><button aria-label="Close">×</button></form><div class="tag">CyPHER · Fictional example</div><h3 id="srcTitle">Three mentions, how many sources?</h3><p>Choose a record to see where its claim came from.</p><div class="records"><button aria-pressed="true">City bulletin</button><button aria-pressed="false">Evening paper</button><button aria-pressed="false">Local radio</button></div><div aria-live="polite"><blockquote id="excerpt"></blockquote><p id="origin"></p></div><p class="aside">This example illustrates the review process with invented text. The research prototype works with Chinese-language documents.</p></dialog>
+<script src="main.js"></script>
+</body></html>
