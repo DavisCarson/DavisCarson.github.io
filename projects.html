@@ -5,22 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Projects | Davis Carson</title>
 <meta name="description" content="Vaela, CyPHER, Branchworks and a Transformer in NumPy. Try the color and source demos.">
-<link rel="icon" type="image/svg+xml" href="swimmer.svg">
-<link rel="stylesheet" href="wiki.css">
-</head>
-<body id="top">
+<link rel="icon" type="image/svg+xml" href="waves.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pages.css"></head>
+<body class="inside" id="top">
 <a href="#main" class="skip">Skip to content</a>
-<header>
-<div class="name"><a href="index.html"><svg class="swim" viewBox="0 0 84 34" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-<path stroke-width="3.1" d="M25 22 41 14 33 6 19 11"/>
-<circle cx="51" cy="15" r="4.7" fill="currentColor" stroke="none"/>
-<path d="M6 22q5-3.6 10 0t10 0 10 0 10 0 10 0 10 0 10 0M15 28q5-3.6 10 0t10 0 10 0 10 0 10 0" stroke-width="1.9"/>
-<path d="m9 11 3 1m1-7 3 3m-9 9h3" stroke-width="1.45"/>
-</g></svg>Davis Carson</a></div>
-<nav aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="news.html">News</a><a href="projects.html" aria-current="page">Projects</a><a href="research.html">Research</a><a href="Davis_Carson_CV.pdf">CV</a></nav>
-</header>
-<main id="main"><h1>Projects</h1><div class="pair">
+<header><div class="wrap bar"><a class="brand" href="index.html" aria-label="Davis Carson home"><svg viewBox="0 0 52 32" width="44" height="30" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" aria-hidden="true"><path d="M3 9 Q10 1 18 8 T34 8 T49 7 M3 17 Q10 9 18 16 T34 16 T49 15 M3 25 Q10 17 18 24 T34 24 T49 23"/></svg>DC</a>
+<nav aria-label="Main"><a href="about.html">About</a><a aria-current="page" href="projects.html">Projects</a><a href="research.html">Research</a><a href="news.html">News</a><a href="blog.html">Blog</a><a href="Davis_Carson_CV.pdf">CV</a></nav></div></header>
+<main class="wrap" id="main"><h1>Projects</h1><div class="pair">
 <article id="vaela"><button class="art palette" data-dialog="colors" aria-label="Try the Vaela color example"><span class="chips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></button>
 <h2><a href="projects.html#vaela-details">Vaela</a></h2>
 <p>I built a styling app that helps people find clothes and cosmetics in shades they already like. So far, 5,000 people have used it.</p>
@@ -43,7 +35,7 @@
 <section class="prose"><h2>Other projects</h2>
 <h3>Branchworks</h3><p>Two teammates and I built a virtual notebook for researchers. We wrote our own version tracking so a researcher could review an earlier draft of a note and see what changed.</p>
 <h3>Transformer from scratch</h3><p>I implemented multi-head attention and masking in NumPy. One way to test the mask is to <a href="research.html#attention">change the last token</a> and see what happens to the earlier ones.</p></section></main>
-<footer><a href="mailto:daviscarson@ufl.edu">daviscarson@ufl.edu</a><a href="#top">Back to top ↑</a></footer>
+<footer class="wrap"><a href="mailto:daviscarson@ufl.edu">daviscarson@ufl.edu</a><a href="#top">Back to top ↑</a></footer>
 <dialog id="colors" aria-labelledby="colorTitle"><form method="dialog"><button aria-label="Close">×</button></form><div class="tag">Vaela · Interactive example</div><h3 id="colorTitle">How close are these shades?</h3><p>Change either swatch to calculate its perceptual distance from the other. Smaller values indicate more similar colors.</p><div class="choices"><label>Reference<input id="a" type="color" value="#ab5749"></label><label>Comparison<input id="b" type="color" value="#c16756"></label></div><output for="a b" id="score"></output><p>Computed here from sRGB under D65 using CIEDE2000 with unit weights. This example uses the formula directly.</p><button class="action" id="match">Match shades</button> <button class="action" id="reset">Reset</button></dialog>
 <dialog id="sources" aria-labelledby="srcTitle"><form method="dialog"><button aria-label="Close">×</button></form><div class="tag">CyPHER · Fictional example</div><h3 id="srcTitle">Three mentions, how many sources?</h3><p>Choose a record to see where its claim came from.</p><div class="records"><button aria-pressed="true">City bulletin</button><button aria-pressed="false">Evening paper</button><button aria-pressed="false">Local radio</button></div><div aria-live="polite"><blockquote id="excerpt"></blockquote><p id="origin"></p></div><p class="aside">This example illustrates the review process with invented text. The research prototype works with Chinese-language documents.</p></dialog>
 <script src="main.js"></script>
