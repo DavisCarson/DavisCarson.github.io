@@ -26,3 +26,5 @@ nav a[aria-current]{color:var(--blue);text-decoration:underline}
 @media(max-width:680px){nav{gap:.8rem}.brand{gap:0;font-size:0}.brand svg{width:30px}.inside main{padding:2rem 0}.inside .intro{display:block}.inside .intro img{float:left;width:28%;margin:.35rem 1rem .5rem 0}.inside .row{display:block}.inside .intro p{font-size:1rem}}
 @media(max-width:460px){.bar{flex-wrap:nowrap;gap:.5rem}nav{flex:1;justify-content:space-between;gap:.32rem}nav a{font-size:.87rem}.brand svg{width:26px}}
 @media(max-width:370px){nav a{font-size:.78rem}.bar.wrap{width:94%}.brand svg{width:23px}nav{gap:.15rem}}
+@media (max-width:490px){.social{font-size:.86rem;column-gap:.6rem;justify-content:space-between}}
+@media (max-width:370px){.social{justify-content:flex-start;max-width:15rem;column-gap:1.1rem}}
