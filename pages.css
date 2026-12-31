@@ -31,3 +31,5 @@ nav a[aria-current]{color:var(--blue);text-decoration:underline}
 
 footer .edited{flex:0 0 100%;margin:0;text-align:center;font:normal .6875rem/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:#5b6779}
 footer .edited time{font:inherit;color:inherit}
+
+@media(max-width:500px){nav a{font-size:clamp(.72rem,3.35vw,.88rem);white-space:nowrap}.bar.wrap{width:94%}.bar nav{gap:.25rem;flex:1;justify-content:space-between}.bar .brand{width:24px;flex-shrink:0}.bar .brand svg{width:100%}}

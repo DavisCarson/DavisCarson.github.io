@@ -11,27 +11,27 @@
 <body class="inside" id="top">
 <a href="#main" class="skip">Skip to content</a>
 <header><div class="wrap bar"><a class="brand" href="index.html" aria-label="Davis Carson home"><svg viewBox="0 0 52 32" width="44" height="30" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" aria-hidden="true"><path d="M3 9 Q10 1 18 8 T34 8 T49 7 M3 17 Q10 9 18 16 T34 16 T49 15 M3 25 Q10 17 18 24 T34 24 T49 23"/></svg>DC</a>
-<nav aria-label="Main"><a href="about.html">About</a><a aria-current="page" href="projects.html">Projects</a><a href="research.html">Research</a><a href="news.html">News</a><a href="blog.html">Blog</a><a href="Davis_Carson_CV.pdf">CV</a></nav></div></header>
+<nav aria-label="Main"><a href="about.html">About Me</a><a aria-current="page" href="projects.html">Projects</a><a href="research.html">Research</a><a href="news.html">News</a><a href="blog.html">Blog</a><a href="Davis_Carson_CV.pdf">CV</a></nav></div></header>
 <main class="wrap" id="main"><h1>Projects</h1><div class="pair">
-<article id="vaela"><button class="art palette" data-dialog="colors" aria-label="Try the Vaela color example"><span class="chips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></button>
-<h2><a href="projects.html#vaela-details">Vaela</a></h2>
-<p>I built a styling app that helps people find clothes and cosmetics in shades they already like. So far, 5,000 people have used it.</p>
-<button class="action" data-dialog="colors">Compare two colors</button></article>
 <article id="cypher"><button class="art papers" data-dialog="sources" aria-label="Try the CyPHER evidence example">
 <svg viewBox="0 0 450 190" aria-hidden="true" fill="none"><defs><pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#92afde"/></pattern><g id="paper"><rect width="132" height="128" x="0" y="0" rx="3" fill="#fff" stroke="#92a9ce"/><path d="M16 20h57" stroke="#2d5089" stroke-width="6"/><path d="M16 35h96M16 42h81M16 49h94M16 88h101M16 95h88M16 102h95M16 109h64" stroke="#aabbd8" stroke-width="2.5"/><path d="M16 61h99M16 71h74" stroke="#ffcd73" stroke-width="7"/><path d="M16 61h99M16 71h74" stroke="#8e541e" stroke-width="1.8"/></g></defs>
 <rect width="450" height="190" fill="url(#dots)"/><g transform="translate(68 34) rotate(-5 66 64)"><use href="#paper"/></g><g transform="translate(251 29) rotate(5 66 64)"><use href="#paper"/></g><path d="M167 92 C219 92 224 86 266 86" stroke="#144db2" stroke-width="2" stroke-dasharray="4 4"/><circle cx="167" cy="92" r="5" fill="#144db2"/><circle cx="266" cy="86" r="5" fill="#144db2"/></svg></button>
 <h2><a href="projects.html#cypher-details">CyPHER</a></h2>
 <p>Five articles can all quote the same source. I led 64 interviews to learn how analysts check claims, then built a search tool with my team to trace reprints.</p>
-<button class="action" data-dialog="sources">Trace a reprint</button></article></div>
+<button class="action" data-dialog="sources">Trace a reprint</button></article>
+<article id="vaela"><button class="art palette" data-dialog="colors" aria-label="Try the Vaela color example"><span class="chips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></button>
+<h2><a href="projects.html#vaela-details">Vaela</a></h2>
+<p>I built a styling app that helps people find clothes and cosmetics in shades they already like. So far, 5,000 people have used it.</p>
+<button class="action" data-dialog="colors">Compare two colors</button></article></div>
+<section class="prose" id="cypher-details"><h2>CyPHER</h2>
+<p>I lead a five-person team that started in UF’s Hacking for Defense program. I conducted 64 interviews to understand how analysts compare official statements over time.</p>
+<p>We built a search tool in Python and FastAPI around a collection of 5,154 Chinese-language documents. Each result links to the passage it came from. Analysts can follow a reprint to its source and export the passages they want to keep as HTML or JSON. That lets them bring the evidence into their own notes without losing the link to the source.</p>
+<p>In December 2026 I <a href="news.html#hawaii">demonstrated the prototype in Hawaii</a>. The <button class="action" data-dialog="sources">reprint example</button> here uses a fictional city bulletin.</p></section>
 <section class="prose" id="vaela-details"><h2>Vaela</h2>
 <p>I recruited and managed a team of five to build <a href="https://vaela.ai/">Vaela</a>. So far, 5,000 people have used it, and our App Store release is pending. One of our first problems was matching a color across brands. What one company calls rose might look closer to another company’s coral.</p>
 <p>I used FAISS to find candidate products, then ranked their shades using CIEDE2000, a measure of how different two colors look. <button class="action" data-dialog="colors">Try the formula</button> on a pair of swatches.</p>
 <p>For wardrobe planning, I connected a language model to the user’s closet, calendar and weather data. If it suggests a piece the user doesn’t own, the system can flag the mistake and ask for a revision. In a test with a synthetic wardrobe profile, the agent corrected all four rule violations on its next attempt. I’m interested in whether that holds up across different wardrobes and what the extra requests cost.</p>
 <p>I presented Vaela at UF’s Herbert Wertheim College of Engineering on behalf of the AI Systems program. <a href="research.html#color">Read my color matching note</a>.</p></section>
-<section class="prose" id="cypher-details"><h2>CyPHER</h2>
-<p>I lead a five-person team that started in UF’s Hacking for Defense program. I conducted 64 interviews to understand how analysts compare official statements over time.</p>
-<p>We built a search tool in Python and FastAPI around a collection of 5,154 Chinese-language documents. Each result links to the passage it came from. Analysts can follow a reprint to its source and export the passages they want to keep as HTML or JSON. That lets them bring the evidence into their own notes without losing the link to the source.</p>
-<p>In December 2026 I <a href="news.html#hawaii">demonstrated the prototype in Hawaii</a>. The <button class="action" data-dialog="sources">reprint example</button> here uses a fictional city bulletin.</p></section>
 <section class="prose" id="medicine"><h2>Medical projects</h2>
 <h3>Diagnostic assistant</h3><p>In 2023, I built a prototype in Python using TensorFlow and scikit-learn. It took a list of symptoms and suggested possible diagnoses for a clinician to consider. I tested it with physicians and nurses using simulated cases.</p>
 <h3>Medical student study tool</h3><p>That same year I built a tool that gave medical students feedback as soon as they answered a question. I used medical reference material to guide the language model’s feedback.</p></section>
