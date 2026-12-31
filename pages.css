@@ -28,3 +28,6 @@ nav a[aria-current]{color:var(--blue);text-decoration:underline}
 @media(max-width:370px){nav a{font-size:.78rem}.bar.wrap{width:94%}.brand svg{width:23px}nav{gap:.15rem}}
 @media (max-width:490px){.social{font-size:.86rem;column-gap:.6rem;justify-content:space-between}}
 @media (max-width:370px){.social{justify-content:flex-start;max-width:15rem;column-gap:1.1rem}}
+
+footer .edited{flex:0 0 100%;margin:0;text-align:center;font:normal .6875rem/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:#5b6779}
+footer .edited time{font:inherit;color:inherit}
